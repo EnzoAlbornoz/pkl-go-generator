@@ -59,7 +59,7 @@ jobs:
           pattern: dist-*
           path: dist
           merge-multiple: true
-      - uses: jdx/packslip@7b32cd29a9240927882ee18b3db1dcfd8e0328b4 # v1.7.0
+      - uses: jdx/packslip@0143771ed20a611e46ce3df90b8a60655a75af0b # v1.12.2
         id: packslip
         with:
           artifacts: dist/*.tar.gz dist/*.zip
